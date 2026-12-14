@@ -24,5 +24,6 @@ El emprendimiento gestionaba todo su catálogo a través de WhatsApp Business, d
 
 ### Versión Escritorio (Portada y Catálogo)
 <img width="997" height="645" alt="image" src="https://github.com/user-attachments/assets/81399ea7-797a-4151-805b-393e8ed5b53c" />
+
 ### Versión Celular
 <img width="714" height="1599" alt="image" src="https://github.com/user-attachments/assets/c1210e0c-7223-4d63-938f-92560ad9d1ca" />
